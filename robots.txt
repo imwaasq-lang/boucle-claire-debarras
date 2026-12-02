@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://imwaasq-lang.github.io/boucle-claire-debarras/sitemap.xml
